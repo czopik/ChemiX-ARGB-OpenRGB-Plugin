@@ -4,6 +4,11 @@ Native OpenRGB Plugin API 4 DLL for the ESP8266 controller at `192.168.1.16`.
 It registers one OpenRGB device named **ChemiX ARGB Fan Controller** and reads
 zone identifiers and LED counts from `GET /api/state`.
 
+The matching PlatformIO/Arduino firmware is included under
+[`firmware/esp8266-argb-controller`](firmware/esp8266-argb-controller/README.md).
+Its private `include/secrets.h` file and generated `.pio` directory are excluded
+from version control.
+
 The five expected zones are mapped by GPIO, independently of the temporary
 `Fan1`–`Fan4` names returned by the firmware:
 
