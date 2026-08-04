@@ -357,6 +357,8 @@ void sendState() {
   p["manualSpeed"] = pump.manualSpeed;
   p["minSpeed"] = pump.minSpeed;
   p["maxSpeed"] = pump.maxSpeed;
+  p["tachSource"] = pump.tachSource;
+  p["pwmDuty"] = pump.pwmDuty;
   p["rpm"] = pump.rpm;
   String response;
   serializeJson(doc, response);
