@@ -1,0 +1,29 @@
+# Local build output
+build/
+debug/
+release/
+obj/
+moc/
+rcc/
+ui/
+*.obj
+*.dll
+*.exp
+*.lib
+*.pdb
+*.ilk
+
+# Qt and Visual Studio user files
+.qmake.stash
+*.user
+*.suo
+.vs/
+
+# Dependencies expected beside this repository
+third_party/
+toolchain/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
